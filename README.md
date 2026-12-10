@@ -28,6 +28,6 @@ Result: Bmfy f xywnsl!
 - Preserves word lengths, spaces, and punctuation.
 - Not suitable for securing sensitive information.
 
-  ## The Man Himself
+## The Man Himself
   Gaius Julius Caesar https://en.wikipedia.org/wiki/Julius_Caesar
   <img width="500" height="333" alt="image" src="https://github.com/user-attachments/assets/c8bd4c6a-f257-4efb-aa0d-700c915f394d" />
