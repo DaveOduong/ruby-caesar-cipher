@@ -10,10 +10,7 @@ An interactive Ruby program that encrypts and decrypts text using the Caesar cip
 - Accepts text and shift values through user input.
 
 ## Technologies
-- Ruby
-- Arrays and `.rotate()`
-- Methods and string manipulation
-- Standard input/output
+- Ruby Arrays and `.rotate()`, Methods and string manipulation, and Standard input/output
 
 ## Example
 ```text
