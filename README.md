@@ -31,17 +31,19 @@ Result: Bmfy f xywnsl!
 ## The Man Himself
   Gaius Julius Caesar https://en.wikipedia.org/wiki/Julius_Caesar
   <img width="500" height="333" alt="image" src="https://github.com/user-attachments/assets/c8bd4c6a-f257-4efb-aa0d-700c915f394d" />
-  ```text
-First letter to Oppius and Cornelius
-Here’s the first letter, as it might have been written in Caesar’s ciper with a shift of 3 (that is, with the key D):
 
-Caesar's letter: "FDHVDU RSSLR, FRUQHOLR VDO. D. g. YLL Lgxv Pduwldv Euxqglvlxp yhql, dg pxuxp fdvwud srvxl. Srpshlxv hvw Euxqglvl. Plvlw dg ph Q. Pdjlxp gh sdfh. Txdh ylvd vxqw, uhvsrqgl. Krf yrv vwdwlp vfluh yroxl. Fxp lq vshp yhqhur gh frpsrvlwlrqh doltxlg ph frqilfhuh, vwdwlp yrv fhuwlruhv idfldp."
-Obviously, you don’t understand anything. Well, after all, it’s enciphered and you’re not supposed to! So, let’s apply a shift of negative 3 to see what Caesar wrote:
+## Historical Example: First Letter to Oppius and Cornelius
 
-Caesar's letter: "CAESAR OPPIO, CORNELIO SAL. A. d. VII Idus Martias Brundisium veni, ad murum castra posui. Pompeius est Brundisi. Misit ad me N. Magium de pace. Quae visa sunt, respondi. Hoc vos statim scire volui. Cum in spem venero de compositione aliquid me conficere, statim vos certiores faciam."
-Okay, this is in Latin and I don’t imagine most of you speak this language (neither do I). Luckily, the English translation is also available to us:
+An example of Caesar's cipher using a shift of +3 (key D), decoded using -3.
 
-Caesar's letter: "CAESAR TO OPPIUS, CORNELIUS, GREETING. On the 9th of March I came to Brundisium, and under its walls pitched my camp. Pompey is at Brundisium. He sent N. Magius to me to talk of peace. I replied as I thought fit. I wanted you to know this at once. When I have hopes of settled terms, I will inform you immediately."
+| Enciphered (+3) | Deciphered (-3) |
+|---|---|
+| FDHVDU RSSLR, FRUQHOLR VDO. D. g. YLL Lgxv Pduwldv Euxqglvlxp yhql, dg pxuxp fdvwud srvxl. Srpshlxv hvw Euxqglvl. Plvlw dg ph Q. Pdjlxp gh sdfh. Txdh ylvd vxqw, uhvsrqgl. Krf yrv vwdwlp vfluh yroxl. Fxp lq vshp yhqhur gh frpsrvlwlrqh doltxlg ph frqilfhuh, vwdwlp yrv fhuwlruhv idfldp. | CAESAR OPPIO, CORNELIO SAL. A. d. VII Idus Martias Brundisium veni, ad murum castra posui. Pompeius est Brundisi. Misit ad me N. Magium de pace. Quae visa sunt, respondi. Hoc vos statim scire volui. Cum in spem venero de compositione aliquid me conficere, statim vos certiores faciam. |
 
-```
+**English Translation:**
+
+> CAESAR TO OPPIUS, CORNELIUS, GREETING. On the 9th of March I came to Brundisium, and under its walls pitched my camp. Pompey is at Brundisium. He sent N. Magius to me to talk of peace. I replied as I thought fit. I wanted you to know this at once. When I have hopes of settled terms, I will inform you immediately.
+
+**Source:** [Probabilistic World – Caesar's Cipher](https://www.probabilisticworld.com/caesar-cipher/)
+
   
